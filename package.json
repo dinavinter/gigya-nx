@@ -43,14 +43,14 @@
     "http-server": "^14.1.1",
     "jsdom": "~22.1.0",
     "lit": "^3.1.3",
-    "nx": "19.0.2",
+    "nx": "22.7.10",
     "prettier": "^2.6.2",
     "tslib": "^2.6.2",
     "typescript": "~5.4.2",
     "verdaccio": "^5.0.4",
-    "vite": "~5.2.11",
+    "vite": "~6.4.5",
     "vite-plugin-dts": "~3.8.1",
-    "vitest": "^1.6.0"
+    "vitest": "^4.1.11"
   },
   "nx": {
     "includedScripts": []
@@ -58,7 +58,7 @@
   "packageManager": "pnpm@8.15.8",
   "pnpm": {
     "overrides": {
-      "vite": "~5.2.11"
+      "vite": "~6.4.5"
     },
     "workspaceLayout": "auto",
     "packageExtensions": {
